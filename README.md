@@ -1,6 +1,6 @@
 # Project S · P10 · Two large gaps in Shellsort
 
-Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/blob/main/PROJECT-S.md)
+Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Project-S)
 
 Let a uniform permutation of n distinct keys be processed by ordinary Shellsort with gaps (n-a, n-b, 1). For every n ≥ 237, over the entire class 0 < a < b ≤ floor(n/2), the unique minimizer of the executed mean key comparison count is b = floor(n/2), a = floor((14n + 34b − 50)/92). The counterexample at n = 236 establishes the threshold for this all-larger-sizes statement. In gap coordinates the class is n > h > g ≥ ceil(n/2).
 
